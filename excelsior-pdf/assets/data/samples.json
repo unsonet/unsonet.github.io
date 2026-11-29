@@ -251,7 +251,6 @@
       "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/jsPDF-AutoTable/custom.pdf"
     ]
   },
-
   {
     "id": "tabula-java/20",
     "url": [
@@ -281,6 +280,41 @@
     ]
   },
   {
+    "id": "tabula-java/argentina_diputados_voting_record",
+    "url": [
+      "./assets/pdf/tabula-java/argentina_diputados_voting_record.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/argentina_diputados_voting_record.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/campaign_donors",
+    "url": [
+      "./assets/pdf/tabula-java/campaign_donors.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/campaign_donors.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/eu-017",
+    "url": [
+      "./assets/pdf/tabula-java/campaign_donors.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/eu-017.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/failing_sort",
+    "url": [
+      "./assets/pdf/tabula-java/failing_sort.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/failing_sort.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/failing_sort",
+    "url": [
+      "./assets/pdf/tabula-java/failing_sort.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/failing_sort.pdf"
+    ]
+  },
+  {
     "id": "tabula-java/frx_2012_disclosure",
     "url": [
       "./assets/pdf/tabula-java/frx_2012_disclosure.pdf",
@@ -288,10 +322,45 @@
     ]
   },
   {
+    "id": "tabula-java/offense",
+    "url": [
+      "./assets/pdf/tabula-java/offense.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/offense.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/Publication_of_award_of_Bids_for_Transport_Sector__August_2016",
+    "url": [
+      "./assets/pdf/tabula-java/Publication_of_award_of_Bids_for_Transport_Sector__August_2016.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/Publication_of_award_of_Bids_for_Transport_Sector__August_2016.pdf"
+    ]
+  },
+  {
     "id": "tabula-java/sort_exception",
     "url": [
       "./assets/pdf/tabula-java/sort_exception.pdf",
       "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/sort_exception.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/spreadsheet_no_bounding_frame",
+    "url": [
+      "./assets/pdf/tabula-java/spreadsheet_no_bounding_frame.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/spreadsheet_no_bounding_frame.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/twotables",
+    "url": [
+      "./assets/pdf/tabula-java/twotables.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/twotables.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/us-020",
+    "url": [
+      "./assets/pdf/tabula-java/us-020.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/us-020.pdf"
     ]
   }
 ]
