@@ -294,17 +294,17 @@
     ]
   },
   {
-    "id": "tabula-java/eu-017",
+    "id": "tabula-java/eu-002",
     "url": [
-      "./assets/pdf/tabula-java/campaign_donors.pdf",
-      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/eu-017.pdf"
+      "./assets/pdf/tabula-java/eu-002.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/eu-002.pdf"
     ]
   },
   {
-    "id": "tabula-java/failing_sort",
+    "id": "tabula-java/eu-017",
     "url": [
-      "./assets/pdf/tabula-java/failing_sort.pdf",
-      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/failing_sort.pdf"
+      "./assets/pdf/tabula-java/eu-017.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/eu-017.pdf"
     ]
   },
   {
@@ -322,6 +322,13 @@
     ]
   },
   {
+    "id": "tabula-java/indictb1h_14",
+    "url": [
+      "./assets/pdf/tabula-java/indictb1h_14.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/indictb1h_14.pdf"
+    ]
+  },
+  {
     "id": "tabula-java/offense",
     "url": [
       "./assets/pdf/tabula-java/offense.pdf",
@@ -333,6 +340,27 @@
     "url": [
       "./assets/pdf/tabula-java/Publication_of_award_of_Bids_for_Transport_Sector__August_2016.pdf",
       "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/Publication_of_award_of_Bids_for_Transport_Sector__August_2016.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/puertos1",
+    "url": [
+      "./assets/pdf/tabula-java/puertos1.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/puertos1.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/rotated_page",
+    "url": [
+      "./assets/pdf/tabula-java/rotated_page.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/rotated_page.pdf"
+    ]
+  },
+  {
+    "id": "tabula-java/schools",
+    "url": [
+      "./assets/pdf/tabula-java/schools.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/schools.pdf"
     ]
   },
   {
