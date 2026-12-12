@@ -294,6 +294,13 @@
     ]
   },
   {
+    "id": "tabula-java/china",
+    "url": [
+      "./assets/pdf/tabula-java/china.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/china.pdf"
+    ]
+  },
+  {
     "id": "tabula-java/eu-002",
     "url": [
       "./assets/pdf/tabula-java/eu-002.pdf",
