@@ -210,10 +210,31 @@
     ]
   },
   {
+    "id": "jsPDF-AutoTable/horizontalPageBreak",
+    "url": [
+      "./assets/pdf/jsPDF-AutoTable/horizontalPageBreak.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/jsPDF-AutoTable/horizontalPageBreak.pdf"
+    ]
+  },
+  {
+    "id": "jsPDF-AutoTable/horizontalPageBreakRepeat",
+    "url": [
+      "./assets/pdf/jsPDF-AutoTable/horizontalPageBreakRepeat.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/jsPDF-AutoTable/horizontalPageBreakRepeat.pdf"
+    ]
+  },
+  {
     "id": "jsPDF-AutoTable/long",
     "url": [
       "./assets/pdf/jsPDF-AutoTable/long.pdf",
       "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/jsPDF-AutoTable/long.pdf"
+    ]
+  },
+   {
+    "id": "jsPDF-AutoTable/nested",
+    "url": [
+      "./assets/pdf/jsPDF-AutoTable/nested.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/jsPDF-AutoTable/nested.pdf"
     ]
   },
   {
@@ -235,6 +256,27 @@
     "url": [
       "./assets/pdf/jsPDF-AutoTable/basic.pdf",
       "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/jsPDF-AutoTable/basic.pdf"
+    ]
+  },
+    {
+    "id": "jsPDF-AutoTable/multiple",
+    "url": [
+      "./assets/pdf/jsPDF-AutoTable/multiple.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/jsPDF-AutoTable/multiple.pdf"
+    ]
+  },
+  {
+    "id": "jsPDF-AutoTable/content",
+    "url": [
+      "./assets/pdf/jsPDF-AutoTable/content.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/jsPDF-AutoTable/content.pdf"
+    ]
+  },
+  {
+    "id": "jsPDF-AutoTable/horizontalPageBreakBehaviour",
+    "url": [
+      "./assets/pdf/jsPDF-AutoTable/horizontalPageBreakBehaviour.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/jsPDF-AutoTable/horizontalPageBreakBehaviour.pdf"
     ]
   },
   {
@@ -336,6 +378,13 @@
     ]
   },
   {
+    "id": "tabula-java/mednine",
+    "url": [
+      "./assets/pdf/tabula-java/mednine.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/mednine.pdf"
+    ]
+  },
+  {
     "id": "tabula-java/offense",
     "url": [
       "./assets/pdf/tabula-java/offense.pdf",
@@ -368,6 +417,13 @@
     "url": [
       "./assets/pdf/tabula-java/schools.pdf",
       "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/schools.pdf"
+    ]
+  },
+   {
+    "id": "tabula-java/should_detect_rulings",
+    "url": [
+      "./assets/pdf/tabula-java/should_detect_rulings.pdf",
+      "https://raw.githubusercontent.com/unsonet/excelsior-pdf-demo/main/src/assets/pdf/tabula-java/should_detect_rulings.pdf"
     ]
   },
   {
